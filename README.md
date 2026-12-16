@@ -1,22 +1,19 @@
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Discord-YOUR_DISCORD-000000?style=for-the-badge&logo=discord&logoColor=white" />
-  <a href="https://github.com/YOUR_USERNAME">
+  <a href="https://discord.com/users/YOUR_DISCORD_ID">
+    <img src="https://img.shields.io/badge/Discord-CONTACT-000000?style=for-the-badge&logo=discord&logoColor=white" />
+  </a>
+  <a href="https://github.com/santedevs">
     <img src="https://img.shields.io/badge/GitHub-SANTE-000000?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  
+</p>
+
 <p align="center">
   <b>FULL STACK DEVELOPER</b>
 </p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;Building+digital+experiences;Turning+ideas+into+reality" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/santedevs">
-    <img src="https://img.shields.io/badge/GITHUB-SANTE-000000?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
 </p>
 
 <hr/>
@@ -28,8 +25,6 @@
   Focused on building modern websites, applications and systems.<br/>
   Always learning. Always improving.
 </p>
-
-
 
 <h3 align="center">TECH STACK</h3>
 
