@@ -1,8 +1,10 @@
 
-<a href="https://github.com/santedevs">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=180&section=header&text=SANTE&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=45" />
-</a>
-
+<p align="center">
+  <img src="https://img.shields.io/badge/Discord-YOUR_DISCORD-000000?style=for-the-badge&logo=discord&logoColor=white" />
+  <a href="https://github.com/YOUR_USERNAME">
+    <img src="https://img.shields.io/badge/GitHub-SANTE-000000?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  
 <p align="center">
   <b>FULL STACK DEVELOPER</b>
 </p>
