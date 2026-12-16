@@ -27,10 +27,12 @@
   Always learning. Always improving.
 </p>
 
+
+
 <h3 align="center">TECH STACK</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,nodejs,react,nextjs,php,python,mysql,mongodb,git,github,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,nextjs,html,css,js,rust&theme=dark" />
 </p>
 
 <h3 align="center">CURRENTLY FOCUSED ON</h3>
