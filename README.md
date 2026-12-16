@@ -6,7 +6,7 @@
 
 
 <p align="center">
-  <a href="https://discord.com/users/YOUR_DISCORD_ID">
+  <a href="https://discord.com/users/417882636477005848">
     <img src="https://img.shields.io/badge/Discord-CONTACT-000000?style=for-the-badge&logo=discord&logoColor=white" />
   </a>
   <a href="https://github.com/santedevs">
